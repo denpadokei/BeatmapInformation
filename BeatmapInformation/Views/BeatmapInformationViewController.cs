@@ -523,7 +523,7 @@ namespace BeatmapInformation.Views
             // デバッグ中はBSML再読み込みを頻繁に行うのでカバー画像再読み込みしないと不便だけどリリースするときには消して何ら問題ない
 #if DEBUG
             if (Input.GetKeyDown(KeyCode.Q)) {
-                this.SetCover(this._coverSprite);
+                this.StartCoroutine(this.SetCover(this._coverSprite));
             }
 #endif
             this.UpdateSongTime();

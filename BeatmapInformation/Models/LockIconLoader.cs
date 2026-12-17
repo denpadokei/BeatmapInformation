@@ -1,4 +1,3 @@
-using BeatSaberMarkupLanguage;
 using IPA.Loader.Features;
 using System;
 using System.Collections.Generic;
@@ -38,7 +37,7 @@ namespace BeatmapInformation.Models
                 using (unLockPngStream) {
                     var data = new byte[unLockPngStream.Length];
                     unLockPngStream.Read(data, 0, data.Length);
-                    UnLock = SongCore.Utilities.Utils.LoadSpriteRaw(data); ;
+                    UnLock = SongCore.Utilities.Utils.LoadSpriteRaw(data);
                 }
             }
             catch (Exception e) {

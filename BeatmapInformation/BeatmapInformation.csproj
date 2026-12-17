@@ -12,7 +12,7 @@
     <AssemblyName>BeatmapInformation</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <!-- Used by nicoco007/setup-beat-saber in CI. -->
-    <GameVersion>1.40.8</GameVersion>
+    <GameVersion>1.47.0</GameVersion>
     <FileAlignment>512</FileAlignment>
     <DebugSymbols>true</DebugSymbols>
     <DebugType>portable</DebugType>
@@ -250,6 +250,4 @@
     <EmbeddedResource Include="Icon\unlock.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-  </ItemGroup>
 </Project>
