@@ -1,4 +1,4 @@
-﻿using BeatmapInformation.AudioSpectrums;
+using BeatmapInformation.AudioSpectrums;
 using BeatmapInformation.Models;
 using BeatmapInformation.SimpleJsons;
 using BeatmapInformation.WebClients;
@@ -523,7 +523,7 @@ namespace BeatmapInformation.Views
             // デバッグ中はBSML再読み込みを頻繁に行うのでカバー画像再読み込みしないと不便だけどリリースするときには消して何ら問題ない
 #if DEBUG
             if (Input.GetKeyDown(KeyCode.Q)) {
-                HMMainThreadDispatcher.instance.Enqueue(this.SetCover(this._coverSprite));
+                this.SetCover(this._coverSprite);
             }
 #endif
             this.UpdateSongTime();
