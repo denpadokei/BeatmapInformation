@@ -1,13 +1,6 @@
-﻿using BeatSaberMarkupLanguage;
-using IPA.Loader.Features;
 using System;
-using System.Collections.Generic;
-using System.Linq;
 using System.Reflection;
-using System.Text;
-using System.Threading.Tasks;
 using UnityEngine;
-using UnityEngine.UI;
 
 namespace BeatmapInformation.Models
 {
@@ -31,14 +24,14 @@ namespace BeatmapInformation.Models
                 using (lockPngStream) {
                     var data = new byte[lockPngStream.Length];
                     lockPngStream.Read(data, 0, data.Length);
-                    Lock = Utilities.LoadSpriteRaw(data);
+                    Lock = SongCore.Utilities.Utils.LoadSpriteRaw(data);
                 }
 
                 var unLockPngStream = asm.GetManifestResourceStream(UNLOCK_PATH);
                 using (unLockPngStream) {
                     var data = new byte[unLockPngStream.Length];
                     unLockPngStream.Read(data, 0, data.Length);
-                    UnLock = Utilities.LoadSpriteRaw(data); ;
+                    UnLock = SongCore.Utilities.Utils.LoadSpriteRaw(data);
                 }
             }
             catch (Exception e) {
